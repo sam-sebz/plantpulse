@@ -1,0 +1,72 @@
+{
+  "held_out_seeds_2_3_4": {
+    "v1": {
+      "faults": 45,
+      "detected": 45,
+      "false_alarms": 387,
+      "median_lead_time_h": 13.2
+    },
+    "v2": {
+      "faults": 45,
+      "detected": 44,
+      "false_alarms": 0,
+      "median_lead_time_h": 38.2
+    }
+  },
+  "dataset": {
+    "readings": 648000,
+    "downtime_events": 78,
+    "developing_faults": 15,
+    "machines": 5,
+    "days": 90
+  },
+  "early_warning_v1": {
+    "faults": 15,
+    "detected": 15,
+    "missed": 0,
+    "false_alarms": 130,
+    "median_lead_time_h": 20.7,
+    "min_lead_time_h": 5.0
+  },
+  "early_warning_v2": {
+    "faults": 15,
+    "detected": 15,
+    "missed": 0,
+    "false_alarms": 0,
+    "median_lead_time_h": 45.4,
+    "min_lead_time_h": 16.3
+  },
+  "query_performance": {
+    "before": {
+      "monthly_oee_report_ms": 62.2,
+      "trend_24h_one_machine_ms": 25.0
+    },
+    "after": {
+      "monthly_oee_report_ms": 7.3,
+      "trend_24h_one_machine_ms": 2.2
+    },
+    "speedup": {
+      "monthly_oee_report_ms": 8.5,
+      "trend_24h_one_machine_ms": 11.4
+    },
+    "rollup_and_index_build_s": 0.44,
+    "rollup_results_identical_to_raw": true,
+    "rows_scanned_raw_vs_rollup": "648,000 minute rows -> 10,800 hourly rows"
+  },
+  "october_kpis": {
+    "oee_by_machine": {
+      "CEM1": 0.841,
+      "CEM2": 0.868,
+      "CM1": 0.857,
+      "KL1": 0.853,
+      "RM1": 0.827
+    },
+    "kwh_per_t": {
+      "CEM1": 31.596,
+      "CEM2": 18.582,
+      "CM1": 20.653,
+      "KL1": 3.313,
+      "RM1": 9.098
+    }
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "equipment_id": 1,
+    "code": "RM1",
+    "fault": "Bearing failure",
+    "drift_start": "2026-08-26T14:23:00",
+    "failure": "2026-08-28T20:51:00"
+  },
+  {
+    "equipment_id": 1,
+    "code": "RM1",
+    "fault": "Bearing failure",
+    "drift_start": "2026-10-05T06:35:00",
+    "failure": "2026-10-07T19:26:00"
+  },
+  {
+    "equipment_id": 1,
+    "code": "RM1",
+    "fault": "Bearing failure",
+    "drift_start": "2026-10-20T03:13:00",
+    "failure": "2026-10-23T23:31:00"
+  },
+  {
+    "equipment_id": 2,
+    "code": "KL1",
+    "fault": "Refractory hot spot",
+    "drift_start": "2026-08-07T17:56:00",
+    "failure": "2026-08-10T05:22:00"
+  },
+  {
+    "equipment_id": 2,
+    "code": "KL1",
+    "fault": "Refractory hot spot",
+    "drift_start": "2026-09-09T22:06:00",
+    "failure": "2026-09-11T15:17:00"
+  },
+  {
+    "equipment_id": 2,
+    "code": "KL1",
+    "fault": "Refractory hot spot",
+    "drift_start": "2026-10-06T05:57:00",
+    "failure": "2026-10-09T19:15:00"
+  },
+  {
+    "equipment_id": 3,
+    "code": "CM1",
+    "fault": "Bearing failure",
+    "drift_start": "2026-08-15T16:20:00",
+    "failure": "2026-08-18T08:53:00"
+  },
+  {
+    "equipment_id": 3,
+    "code": "CM1",
+    "fault": "Bearing failure",
+    "drift_start": "2026-08-24T14:24:00",
+    "failure": "2026-08-27T03:21:00"
+  },
+  {
+    "equipment_id": 3,
+    "code": "CM1",
+    "fault": "Bearing failure",
+    "drift_start": "2026-10-18T08:24:00",
+    "failure": "2026-10-20T22:47:00"
+  },
+  {
+    "equipment_id": 4,
+    "code": "CEM1",
+    "fault": "Bearing failure",
+    "drift_start": "2026-08-16T22:44:00",
+    "failure": "2026-08-20T20:39:00"
+  },
+  {
+    "equipment_id": 4,
+    "code": "CEM1",
+    "fault": "Bearing failure",
+    "drift_start": "2026-10-01T06:09:00",
+    "failure": "2026-10-02T23:43:00"
+  },
+  {
+    "equipment_id": 4,
+    "code": "CEM1",
+    "fault": "Bearing failure",
+    "drift_start": "2026-10-20T03:13:00",
+    "failure": "2026-10-21T12:38:00"
+  },
+  {
+    "equipment_id": 5,
+    "code": "CEM2",
+    "fault": "Bearing failure",
+    "drift_start": "2026-08-08T23:39:00",
+    "failure": "2026-08-12T19:16:00"
+  },
+  {
+    "equipment_id": 5,
+    "code": "CEM2",
+    "fault": "Bearing failure",
+    "drift_start": "2026-08-17T06:56:00",
+    "failure": "2026-08-19T16:48:00"
+  },
+  {
+    "equipment_id": 5,
+    "code": "CEM2",
+    "fault": "Bearing failure",
+    "drift_start": "2026-09-21T18:45:00",
+    "failure": "2026-09-25T13:11:00"
+  }
+]
